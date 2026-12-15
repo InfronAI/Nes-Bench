@@ -1,0 +1,42 @@
+{
+  "clear-10-cards": {
+    "scenario": {
+      "boot": [
+        [0, 90],
+        [8, 2],
+        [0, 88],
+        [8, 2],
+        [0, 78]
+      ],
+      "ready": [58, 20],
+      "objective_start": 10,
+      "target": 10,
+      "frame_budget": 3000,
+      "reference_frames": 880,
+      "goal": "Match and clear all 5 pairs (10 cards) on the Concentration Room tabletop before running out of sanity points or reaching the frame limit."
+    }
+  },
+  "clear-20-cards": {
+    "scenario": {
+      "boot": [
+        [0, 20],
+        [32, 2],
+        [0, 15],
+        [8, 2],
+        [0, 20],
+        [32, 2],
+        [0, 15],
+        [8, 2],
+        [0, 30],
+        [8, 2],
+        [0, 80]
+      ],
+      "ready": [58, 40],
+      "objective_start": 20,
+      "target": 20,
+      "frame_budget": 5400,
+      "reference_frames": 1701,
+      "goal": "Match and clear all 10 pairs (20 cards) in Solitaire mode before running out of sanity points or reaching the frame limit."
+    }
+  }
+}

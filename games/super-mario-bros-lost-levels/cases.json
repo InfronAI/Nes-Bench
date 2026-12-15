@@ -1,0 +1,12 @@
+{
+  "world-1-1-clear": {
+    "scenario": {
+      "clear_mode": "stage",
+      "frame_budget": 4200,
+      "reference_frames": 1728,
+      "target": 2960,
+      "min_clear_distance": 2600,
+      "goal": "Clear Super Mario Bros.: The Lost Levels World 1-1 by reaching the flagpole without losing the life."
+    }
+  }
+}

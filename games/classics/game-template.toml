@@ -1,0 +1,22 @@
+scenario_files = ["environment/scenario.json", "tests/scenario.json"]
+
+[files]
+"environment/Dockerfile" = "../shared/agent.Dockerfile"
+"environment/CONTROLLER.md" = "../shared/CONTROLLER.md"
+"environment/play.py" = "../shared/play.py"
+"environment/controller_overlay.py" = "../shared/controller_overlay.py"
+"environment/nes.py" = "../shared/nes.py"
+"environment/policy.py" = "../shared/policy.py"
+"environment/game.py" = "game.py"
+"environment/requirements.txt" = "requirements.txt"
+"environment/game-requirements.txt" = "game-requirements.txt"
+"tests/Dockerfile" = "../shared/verifier.Dockerfile"
+"tests/verify.py" = "../shared/verify.py"
+"tests/scoring.py" = "../shared/objective/scoring.py"
+"tests/test.sh" = "../shared/test.sh"
+"tests/controller_overlay.py" = "../shared/controller_overlay.py"
+"tests/nes.py" = "../shared/nes.py"
+"tests/policy.py" = "../shared/policy.py"
+"tests/game.py" = "game.py"
+"tests/requirements.txt" = "requirements.txt"
+"tests/game-requirements.txt" = "game-requirements.txt"

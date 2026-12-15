@@ -1,0 +1,10 @@
+{
+  "stage-1-clear": {
+    "scenario": {
+      "target": 20,
+      "frame_budget": 7200,
+      "reference_frames": 2397,
+      "goal": "Clear Stage 1 of Big City Sliding Blaster by destroying all 20 enemies without losing all health or exceeding the frame limit."
+    }
+  }
+}

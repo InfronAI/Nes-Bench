@@ -1,0 +1,10 @@
+Nova the Squirrel (NES) — Copyright (C) NovaSquirrel
+Upstream source: https://github.com/NovaSquirrel/NovaTheSquirrel
+Pinned binary: novathesquirrel.nes
+SHA-256: 818877d6fe0d935d9531abb369d03aa45e58db03718dda4a032d7f478985b69b
+
+Code is licensed under the GNU General Public License, Version 3 (GPL-3.0) or
+later (https://www.gnu.org/licenses/gpl-3.0.txt). Game graphics, music, and
+level assets are licensed under Creative Commons Attribution-NonCommercial 4.0
+International (CC BY-NC 4.0) by NovaSquirrel for non-commercial benchmark and
+research use.

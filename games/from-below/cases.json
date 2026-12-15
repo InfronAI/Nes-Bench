@@ -1,0 +1,18 @@
+{
+  "kraken-4-lines": {
+    "scenario": {
+      "target": 4,
+      "frame_budget": 2500,
+      "reference_frames": 722,
+      "goal": "Clear at least 4 lines in From Below's Kraken Battle mode before topping out or reaching the frame limit."
+    }
+  },
+  "kraken-8-lines": {
+    "scenario": {
+      "target": 8,
+      "frame_budget": 4500,
+      "reference_frames": 1082,
+      "goal": "Clear at least 8 lines in From Below's Kraken Battle mode before topping out or reaching the frame limit."
+    }
+  }
+}

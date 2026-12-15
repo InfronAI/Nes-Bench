@@ -1,0 +1,10 @@
+Concentration Room (NES) — Copyright (C) 2010 Damian Yerrick
+Upstream source: https://github.com/pinobatch/croom-nes
+Pinned binary: croom.nes
+SHA-256: 2ce17df1ad66a8a0533c0a8739f5b5ebe275c264924bbe350c42c5ac0394f20e
+
+Licensed under the GNU General Public License, Version 3 (GPL-3.0).
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 3 of the License, or (at your option) any later
+version. Full license text: https://www.gnu.org/licenses/gpl-3.0.txt

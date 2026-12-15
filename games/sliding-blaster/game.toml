@@ -1,0 +1,35 @@
+title = "Big City Sliding Blaster"
+extends = "../shared/objective"
+
+[defaults]
+task_version = "3.0.1"
+boot = [
+  [0, 60],
+  [8, 2],
+  [0, 78],
+  [8, 2],
+  [0, 78],
+]
+ready = [1038, 20]
+loss = [67, 0]
+objective = "enemies_left"
+objective_start = 20
+
+[defaults.actions]
+no_op = 0
+left = 64
+right = 128
+thrust = 1
+shoot = 2
+left_thrust = 65
+right_thrust = 129
+left_shoot = 66
+right_shoot = 130
+thrust_shoot = 3
+left_thrust_shoot = 67
+right_thrust_shoot = 131
+
+[defaults.metrics]
+enemies_left = 1038
+health = 67
+ammo = 69

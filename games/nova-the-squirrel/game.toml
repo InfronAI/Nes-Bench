@@ -1,0 +1,40 @@
+title = "Nova the Squirrel"
+extends = "../shared/objective"
+
+[defaults]
+boot = [
+  [0, 90],
+  [8, 2],
+  [0, 98],
+  [8, 2],
+  [0, 88],
+  [1, 2],
+  [0, 58],
+  [32, 2],
+  [0, 18],
+  [1, 2],
+  [0, 68],
+]
+ready = [75, 4]
+loss = [75, 0]
+clear_condition = [168, 1]
+objective = "x"
+
+[defaults.actions]
+no_op = 0
+left = 64
+right = 128
+down = 32
+up = 16
+jump = 1
+ability = 2
+right_jump = 129
+left_jump = 65
+right_ability = 130
+right_jump_ability = 131
+
+[defaults.metrics]
+x = 38
+y = 39
+health = 75
+level = 168

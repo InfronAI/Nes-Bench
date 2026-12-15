@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NES-Bench</title>
+  <link rel="icon" href="/favicon.ico" sizes="16x16 32x32">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="/"><img src="/favicon.png" width="28" height="28" alt=""><span class="brand-name">NES<span>-Bench</span></span></a>
+  <nav aria-label="Main navigation">
+    <a href="/">Runs</a><a href="/tasks">Tasks</a><a href="/leaderboard">Leaderboard</a>
+  </nav>
+  <button id="directory" aria-controls="sidebar" aria-expanded="true" hidden>Run directory</button>
+</header>
+<div class="layout">
+  <aside id="sidebar" aria-label="Run directory" hidden>
+    <div class="sidebar-head">
+      <div class="section-bar"><h2>Run directory</h2><button id="refresh">Refresh</button></div>
+      <p class="count" id="count" aria-live="polite"></p>
+      <input id="search" type="search" placeholder="Search task, run, or model" aria-label="Search runs">
+      <div class="filters">
+        <select id="status" aria-label="Filter by status"><option value="">All statuses</option><option value="done">Completed</option><option value="timeout">Timeout</option><option value="error">Error</option><option value="running">Running</option></select>
+        <select id="agent" aria-label="Filter by agent"><option value="">All agents</option></select>
+      </div>
+    </div>
+    <nav id="runs" aria-label="Harbor runs"></nav>
+    <p id="directory-message" role="status" class="directory-message"></p>
+  </aside>
+  <main id="content" aria-busy="true"><p class="empty">Loading local runs…</p></main>
+</div>
+</body>
+</html>

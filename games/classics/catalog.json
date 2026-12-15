@@ -1,0 +1,1326 @@
+{
+  "stable_retro_version": "1.0.2",
+  "games": {
+    "adventure-island-ii": {
+      "title": "Adventure Island II",
+      "integration": "AdventureIslandII-Nes-v0",
+      "tier": "stable",
+      "start_state": "FernIsland.Level1",
+      "rom_sha1": [
+        "d30741f41f76b34c08032fc61579dc5963f1443d"
+      ],
+      "cases": {
+        "fern-island-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage_clear": {
+                "address": 62,
+                "type": "|u1"
+              },
+              "scroll_x": {
+                "address": 848,
+                "type": "<u2"
+              }
+            },
+            "metric": "stage_clear",
+            "target": 1,
+            "progress_metric": "scroll_x",
+            "progress_target": 3840,
+            "frame_budget": 7200,
+            "reference_frames": 1522,
+            "goal": "Clear Area 1 of Fern Island in Adventure Island II by reaching the goal sign at the end of the stage."
+          }
+        }
+      }
+    },
+    "balloon-fight": {
+      "title": "Balloon Fight",
+      "integration": "BalloonFight-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "57f86e49372ae44da79f269973e7db4f443d0b98"
+      ],
+      "cases": {
+        "phase-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "phase": {
+                "address": 59,
+                "type": "|u1"
+              }
+            },
+            "metric": "phase",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 3000,
+            "frame_budget": 7200,
+            "goal": "Clear Phase 1 of Balloon Fight by defeating all enemy balloonists to advance to Phase 2.",
+            "reference_frames": 1298
+          }
+        }
+      }
+    },
+    "batman-the-video-game": {
+      "title": "Batman: The Video Game",
+      "integration": "Batman-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1-1",
+      "rom_sha1": [
+        "a6c56ac787ff11a67921867ffc9f79a57a382657"
+      ],
+      "cases": {
+        "stage-1-1-clear": {
+          "scenario": {
+            "metric": "level",
+            "target": 1,
+            "progress_metric": [
+              [
+                "x_screen",
+                256
+              ],
+              [
+                "x",
+                1
+              ]
+            ],
+            "progress_mode": "composite",
+            "progress_target": 1600,
+            "frame_budget": 7200,
+            "goal": "Clear Stage 1-1 of Batman: The Video Game by reaching the end of the street area to advance to Stage 1-2.",
+            "reference_frames": 2240
+          }
+        }
+      }
+    },
+    "battle-city": {
+      "title": "Battle City",
+      "integration": "BattleCity-Nes-v0",
+      "tier": "stable",
+      "start_state": "stage1",
+      "rom_sha1": [
+        "65185a71dbbc4c2be3cdb80182b10f761d75e848"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "metric": "enemies",
+            "metric_mode": "eq",
+            "target": 0,
+            "require_metrics": {
+              "score": {
+                "gte": 1500
+              }
+            },
+            "progress_metric": "enemies",
+            "progress_mode": "drop",
+            "progress_target": 19,
+            "frame_budget": 9000,
+            "goal": "Clear Stage 1 of Battle City by destroying all 20 enemy tanks while defending your base.",
+            "reference_frames": 3510
+          }
+        }
+      }
+    },
+    "battletoads": {
+      "title": "Battletoads",
+      "integration": "Battletoads-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "d85c9ff489672534fbf61a15f8fa56fff489a34b"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "level": {
+                "address": 13,
+                "type": "|u1"
+              }
+            },
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 50000,
+            "frame_budget": 15000,
+            "goal": "Clear Stage 1 (Ragnarok's Canyon) of Battletoads by defeating the Tall Walker boss to advance to Stage 2.",
+            "reference_frames": 12485
+          }
+        }
+      }
+    },
+    "bubble-bobble": {
+      "title": "Bubble Bobble",
+      "integration": "BubbleBobble-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level01",
+      "rom_sha1": [
+        "c1a8f6a9316080487cfeaca62f3d573cd9d484e9"
+      ],
+      "cases": {
+        "round-one-clear": {
+          "scenario": {
+            "metric": "level",
+            "target": 1,
+            "frame_budget": 5400,
+            "goal": "Clear Round 1 by trapping and bursting its enemies, then advance to Round 2. The `level` counter must increase by at least one.",
+            "progress_metric": "score",
+            "progress_target": 3000,
+            "reference_frames": 942
+          }
+        },
+        "round-two-clear": {
+          "scenario": {
+            "start_state": "Level02",
+            "metric": "level",
+            "target": 1,
+            "frame_budget": 5400,
+            "goal": "Clear Round 2 by trapping and bursting its enemies, then advance to Round 3. The `level` counter must increase by at least one.",
+            "progress_metric": "score",
+            "progress_target": 3000,
+            "reference_frames": 1369
+          }
+        }
+      }
+    },
+    "castlevania": {
+      "title": "Castlevania",
+      "integration": "Castlevania-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "ee09b857c90916edd92a20c463485a610b0a76fd"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 40,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 5000,
+            "frame_budget": 9000,
+            "goal": "Clear Stage 1 of Castlevania by traversing the castle entrance and defeating the Phantom Bat boss.",
+            "reference_frames": 1834
+          }
+        }
+      }
+    },
+    "castlevania-iii-draculas-curse": {
+      "title": "Castlevania III: Dracula's Curse",
+      "integration": "CastlevaniaIIIDraculasCurse-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "23c4dafcc17fa75e8d682931702277659cd59735"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "block": {
+                "address": 51,
+                "type": "|u1"
+              },
+              "boss_hp": {
+                "address": 61,
+                "type": "|u1"
+              },
+              "orb_clear": {
+                "address": 44,
+                "type": "|u1"
+              }
+            },
+            "metric": "orb_clear",
+            "metric_mode": "eq",
+            "target": 1,
+            "require_metrics": {
+              "block": 3,
+              "boss_hp": 0
+            },
+            "progress_metric": "score",
+            "progress_target": 2500,
+            "frame_budget": 13500,
+            "reference_frames": 10972,
+            "goal": "Clear Block 1 of Castlevania III: Dracula's Curse by fighting through the town, defeating the Skeleton King boss, and collecting the Magic Crystal."
+          }
+        }
+      }
+    },
+    "cobra-triangle": {
+      "title": "Cobra Triangle",
+      "integration": "CobraTriangle-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "1ee3dbbb6673fe1e22a432ab086fc317d6b1713e"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 1794,
+                "type": "|u1"
+              },
+              "stage_progress": {
+                "address": 76,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "stage_progress",
+            "progress_target": 200,
+            "frame_budget": 7200,
+            "goal": "Clear Stage 1 of Cobra Triangle by racing down the river to the finish line before time runs out.",
+            "reference_frames": 3210
+          }
+        }
+      }
+    },
+    "contra": {
+      "title": "Contra",
+      "integration": "Contra-Nes",
+      "tier": "experimental",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "979494e7869ac7ab4815fdbd1dc99f893f713fbf"
+      ],
+      "cases": {
+        "jungle-clear": {
+          "scenario": {
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "xscroll",
+            "progress_target": 2048,
+            "goal": "Complete the first Jungle stage and advance to the next stage.",
+            "frame_budget": 7200,
+            "reference_frames": 5821
+          }
+        },
+        "base-one-clear": {
+          "scenario": {
+            "start_state": "Level2",
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 40,
+            "frame_budget": 9000,
+            "goal": "Clear Base 1 (Level 2) of Contra by fighting through the corridor rooms and destroying the core boss to advance to Level 3.",
+            "reference_frames": 8668
+          }
+        }
+      }
+    },
+    "dig-dug-ii": {
+      "title": "Dig Dug II: Trouble in Paradise",
+      "integration": "DigDugIITroubleInParadise-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "6cf59a2d94def6c300cfc350c21abd85f6b59bef"
+      ],
+      "cases": {
+        "round-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "round": {
+                "address": 248,
+                "type": "|u1"
+              }
+            },
+            "metric": "round",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 2000,
+            "frame_budget": 7200,
+            "goal": "Clear Round 1 of Dig Dug II by eliminating all enemies on the island to advance to Round 2.",
+            "reference_frames": 557
+          }
+        }
+      }
+    },
+    "donkey-kong": {
+      "title": "Donkey Kong",
+      "integration": "DonkeyKong-Nes-v0",
+      "tier": "stable",
+      "start_state": "1Player.GameA",
+      "rom_sha1": [
+        "d222dbba5bd3716bbf62ca91167c6a9d15c60065"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 83,
+                "type": "|u1"
+              },
+              "mario_y": {
+                "address": 31,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "mario_y",
+            "progress_mode": "drop",
+            "progress_target": 155,
+            "frame_budget": 7200,
+            "goal": "Clear Stage 1 (25m) of Donkey Kong by climbing the girders to rescue Pauline and advance to Stage 2.",
+            "reference_frames": 2426
+          }
+        }
+      }
+    },
+    "donkey-kong-3": {
+      "title": "Donkey Kong 3",
+      "integration": "DonkeyKong3-Nes-v0",
+      "tier": "stable",
+      "start_state": "1PlayerGameA.Level1",
+      "rom_sha1": [
+        "75e3ab6d075dfc20fa88dc8e420a489aca94bef6"
+      ],
+      "cases": {
+        "round-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "round_clear": {
+                "address": 71,
+                "type": "|u1"
+              }
+            },
+            "metric": "round_clear",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 500,
+            "frame_budget": 7200,
+            "goal": "Clear Round 1 of Donkey Kong 3 by driving Donkey Kong to the top of the vines or eliminating all bugs.",
+            "reference_frames": 1695
+          }
+        }
+      }
+    },
+    "donkey-kong-jr": {
+      "title": "Donkey Kong Jr.",
+      "integration": "DonkeyKongJr-Nes-v0",
+      "tier": "stable",
+      "start_state": "GameA.Level1",
+      "rom_sha1": [
+        "5d8cba2011229dc67ccff6c99e647238f260e7af"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 74,
+                "type": "|u1"
+              },
+              "jr_y": {
+                "address": 63,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "jr_y",
+            "progress_mode": "drop",
+            "progress_target": 150,
+            "frame_budget": 7200,
+            "goal": "Clear Stage 1 (Vine Scene) of Donkey Kong Jr. by climbing to the key at the top to advance to Stage 2.",
+            "reference_frames": 1013
+          }
+        }
+      }
+    },
+    "double-dragon": {
+      "title": "Double Dragon",
+      "integration": "DoubleDragon-Nes-v0",
+      "tier": "stable",
+      "start_state": "1Player.ModeA.Level1",
+      "rom_sha1": [
+        "96356da50ff4cd4e3d399181ac19dafbf298eea8"
+      ],
+      "cases": {
+        "mission-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "level": {
+                "address": 61,
+                "type": "|u1"
+              }
+            },
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 3000,
+            "frame_budget": 12000,
+            "goal": "Clear Mission 1 of Double Dragon by defeating all street enemies and boss Abobo to advance to Mission 2.",
+            "reference_frames": 10227
+          }
+        }
+      }
+    },
+    "double-dragon-ii-the-revenge": {
+      "title": "Double Dragon II: The Revenge",
+      "integration": "DoubleDragonIITheRevenge-Nes-v0",
+      "tier": "stable",
+      "start_state": "1Player.Warrior.Level1",
+      "rom_sha1": [
+        "fdbf0a18ea677eec5f7437a80449b033526dd68b"
+      ],
+      "cases": {
+        "mission-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "end_freeze": {
+                "address": 54,
+                "type": "|u1"
+              }
+            },
+            "metric": "end_freeze",
+            "target": 1,
+            "require_metrics": {
+              "score": {
+                "gte": 20
+              }
+            },
+            "progress_metric": "score",
+            "progress_target": 100,
+            "frame_budget": 12000,
+            "goal": "Clear Mission 1 (Into the Turf) of Double Dragon II: The Revenge by defeating the stage boss.",
+            "retro_scenario": "double-dragon-ii.json",
+            "reference_frames": 11307
+          },
+          "files": {
+            "environment/double-dragon-ii.json": "scenarios/double-dragon-ii.json",
+            "tests/double-dragon-ii.json": "scenarios/double-dragon-ii.json"
+          }
+        }
+      }
+    },
+    "dragon-warrior": {
+      "title": "Dragon Warrior",
+      "integration": "DragonWarriorPRG1-Nes",
+      "tier": "experimental",
+      "start_state": "start",
+      "rom_sha1": [
+        "240e445ab95c3a5afbef63e9239eacc9f9fe1e19"
+      ],
+      "cases": {
+        "level-two": {
+          "scenario": {
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "experience",
+            "progress_target": 7,
+            "frame_budget": 18000,
+            "goal": "Leave Tantegel Castle, battle monsters in Alefgard, and reach Level 2 in Dragon Warrior.",
+            "reference_frames": 16838
+          }
+        }
+      }
+    },
+    "final-fantasy": {
+      "title": "Final Fantasy",
+      "integration": "FinalFantasy-Nes",
+      "tier": "experimental",
+      "start_state": "start",
+      "rom_sha1": [
+        "c9cfbf5455085e198dce039298b083cd6fc88bce"
+      ],
+      "cases": {
+        "level-two": {
+          "scenario": {
+            "metric": "p1_level_minus1",
+            "target": 1,
+            "progress_metric": "p1_xp",
+            "progress_target": 40,
+            "frame_budget": 18000,
+            "goal": "Battle enemies on the overworld outside Corneria and level up the lead party member to Level 2 in Final Fantasy.",
+            "reference_frames": 3321
+          }
+        }
+      }
+    },
+    "galaga": {
+      "title": "Galaga: Demons of Death",
+      "integration": "GalagaDemonsOfDeath-Nes-v0",
+      "tier": "stable",
+      "start_state": "1Player.Level1",
+      "rom_sha1": [
+        "87e536b900db2976e6b3bd682a4d7ed88ac19dcd"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 1154,
+                "type": "|u1"
+              },
+              "enemies_remaining": {
+                "address": 1172,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "enemies_remaining",
+            "progress_mode": "drop",
+            "progress_target": 40,
+            "frame_budget": 7200,
+            "reference_frames": 1537,
+            "goal": "Clear Stage 1 of Galaga by destroying all 40 alien attackers to advance to Stage 2."
+          }
+        }
+      }
+    },
+    "ghostsn-goblins": {
+      "title": "Ghosts 'n Goblins",
+      "integration": "GhostsnGoblins-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "ca03c76b65f0fe5b1d05149d7e9a97b4d5f44a27"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 172,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 5000,
+            "frame_budget": 12000,
+            "goal": "Clear Stage 1 (Graveyard & Forest) of Ghosts 'n Goblins by defeating the Unicorn boss and collecting the key.",
+            "reference_frames": 2388
+          }
+        }
+      }
+    },
+    "gradius": {
+      "title": "Gradius",
+      "integration": "Gradius-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "9282e87c643557682aee674174821bf3a0fe3876"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 38,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 10000,
+            "frame_budget": 12000,
+            "goal": "Clear Stage 1 (Volcanoes) of Gradius by surviving the terrain and defeating Big Core to advance to Stage 2.",
+            "reference_frames": 10132
+          }
+        }
+      }
+    },
+    "gradius-ii": {
+      "title": "Gradius II",
+      "integration": "GradiusII-Nes-v0",
+      "tier": "stable",
+      "start_state": "1Player.MissileOption.Level1",
+      "rom_sha1": [
+        "6a493cc7a3745f44e2ec4ba0fa71bfa89ff5cf37"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 80,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 1500,
+            "frame_budget": 15000,
+            "goal": "Clear Stage 1 (Artificial Sun) of Gradius II by defeating the Phoenix boss to advance to Stage 2.",
+            "reference_frames": 10857
+          }
+        }
+      }
+    },
+    "ice-climber": {
+      "title": "Ice Climber",
+      "integration": "IceClimber-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "22d57ac6066529d199fcd299159d94820042c7d0"
+      ],
+      "cases": {
+        "mountain-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "mountain": {
+                "address": 89,
+                "type": "|u1"
+              }
+            },
+            "metric": "mountain",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 5000,
+            "frame_budget": 9000,
+            "goal": "Clear Mountain 1 of Ice Climber by scaling the ice floors and reaching the summit to advance to Mountain 2.",
+            "reference_frames": 4409
+          }
+        }
+      }
+    },
+    "kid-icarus": {
+      "title": "Kid Icarus",
+      "integration": "KidIcarus-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "920b7e56f917690b89258a627edacf2a4650685d"
+      ],
+      "cases": {
+        "stage-1-1-clear": {
+          "scenario": {
+            "retro_data": {
+              "level": {
+                "address": 304,
+                "type": "|u1"
+              }
+            },
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 5000,
+            "frame_budget": 12000,
+            "goal": "Clear Stage 1-1 of Kid Icarus by climbing the Underworld and entering the exit door at the top.",
+            "reference_frames": 6046
+          }
+        }
+      }
+    },
+    "kirbys-adventure": {
+      "title": "Kirby's Adventure",
+      "integration": "KirbysAdventure-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "118307da6c77a592f0884baad14120301d8d3a1b"
+      ],
+      "cases": {
+        "stage-1-1-clear": {
+          "scenario": {
+            "retro_data": {
+              "level": {
+                "address": 1387,
+                "type": "|u1"
+              }
+            },
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 5000,
+            "frame_budget": 9000,
+            "goal": "Clear Stage 1-1 (Vegetable Valley) of Kirby's Adventure by reaching the goal door at the end of the stage.",
+            "reference_frames": 2056
+          }
+        }
+      }
+    },
+    "kung-fu": {
+      "title": "Kung Fu",
+      "integration": "KungFu-Nes-v0",
+      "tier": "stable",
+      "start_state": "1Player.Level1",
+      "rom_sha1": [
+        "24a25f9dc3227687239fca9e7bbb1f1b7664d6dd"
+      ],
+      "cases": {
+        "floor-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "floor": {
+                "address": 189,
+                "type": "|u1"
+              }
+            },
+            "metric": "floor",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 6500,
+            "frame_budget": 7200,
+            "reference_frames": 2282,
+            "goal": "Clear Floor 1 of Kung Fu by fighting across the hallway, defeating the Stick Fighter boss, and climbing the stairs to Floor 2."
+          }
+        }
+      }
+    },
+    "life-force": {
+      "title": "Life Force",
+      "integration": "LifeForce-Nes-v0",
+      "tier": "stable",
+      "start_state": "1Player.Level1",
+      "rom_sha1": [
+        "351edb1fdf4bce3bfc56d1eecccfdc6a21bb14f4"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 48,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 10000,
+            "frame_budget": 17000,
+            "goal": "Clear Stage 1 (Organic Cave) of Life Force by destroying the Golem brain boss to advance to Stage 2.",
+            "reference_frames": 13931
+          }
+        }
+      }
+    },
+    "mario-bros": {
+      "title": "Mario Bros.",
+      "integration": "MarioBros-Nes-v0",
+      "tier": "stable",
+      "start_state": "Phase1",
+      "rom_sha1": [
+        "bf43d93d36d7198e65b9b7c4e41db108fe43fcba"
+      ],
+      "cases": {
+        "phase-one-clear": {
+          "scenario": {
+            "metric": "level",
+            "target": 1,
+            "frame_budget": 5400,
+            "goal": "Clear Phase 1 by flipping and kicking its enemies, then advance to Phase 2. The `level` counter must increase by at least one.",
+            "progress_metric": "score",
+            "progress_target": 5000,
+            "reference_frames": 3080
+          }
+        }
+      }
+    },
+    "mega-man": {
+      "title": "Mega Man",
+      "integration": "MegaMan-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "6047e52929dfe8ed4708d325766ccb8d3d583c7d"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "boss_flags": {
+                "address": 93,
+                "type": "|u1"
+              }
+            },
+            "metric": "boss_flags",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 20000,
+            "frame_budget": 12000,
+            "goal": "Clear Cut Man's stage in Mega Man by traversing the stage and defeating the Robot Master boss.",
+            "reference_frames": 10075
+          }
+        }
+      }
+    },
+    "mega-man-2": {
+      "title": "Mega Man 2",
+      "integration": "MegaMan2-Nes-v0",
+      "tier": "stable",
+      "start_state": "Normal.Flashman.Level1",
+      "rom_sha1": [
+        "2ec08f9341003ded125458df8697ca5ef09d2209"
+      ],
+      "cases": {
+        "stage-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "weapons": {
+                "address": 154,
+                "type": "|u1"
+              }
+            },
+            "metric": "weapons",
+            "target": 1,
+            "progress_metric": "progress",
+            "progress_target": 16,
+            "frame_budget": 12000,
+            "goal": "Clear Flash Man's stage in Mega Man 2 by reaching the boss chamber, defeating the Robot Master, and acquiring his weapon.",
+            "reference_frames": 6554
+          }
+        }
+      }
+    },
+    "metroid": {
+      "title": "Metroid",
+      "integration": "Metroid-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "fdbfc7871962f72a1ef57e5a7e456164fb93430b"
+      ],
+      "cases": {
+        "kraid-clear": {
+          "scenario": {
+            "metric": "kraid_status",
+            "target": 1,
+            "progress_metric": "room_x",
+            "progress_target": 16,
+            "frame_budget": 60000,
+            "goal": "Explore Zebes, reach Kraid's Lair, and defeat Kraid in Metroid.",
+            "reference_frames": 49330
+          }
+        }
+      }
+    },
+    "mighty-final-fight": {
+      "title": "Mighty Final Fight",
+      "integration": "MightyFinalFight-Nes-v0",
+      "tier": "stable",
+      "start_state": "Cody.Slum.Level1",
+      "rom_sha1": [
+        "cc5bac121d94b23d7581f4f443dd42f6cfe8eb67"
+      ],
+      "cases": {
+        "round-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 34,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 500,
+            "frame_budget": 26000,
+            "goal": "Clear Round 1 (Slum) of Mighty Final Fight by defeating all Mad Gear enemies and boss Damnd.",
+            "reference_frames": 21823
+          }
+        }
+      }
+    },
+    "ninja-gaiden": {
+      "title": "Ninja Gaiden",
+      "integration": "NinjaGaiden-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "15f245161179ab1959b7dc20e82add024d23aa3d"
+      ],
+      "cases": {
+        "act-1-1-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 109,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 3000,
+            "frame_budget": 9000,
+            "goal": "Clear Act 1-1 of Ninja Gaiden by fighting across the city street and reaching the exit to Act 1-2.",
+            "reference_frames": 3667
+          }
+        }
+      }
+    },
+    "ninja-gaiden-ii-the-dark-sword-of-chaos": {
+      "title": "Ninja Gaiden II: The Dark Sword of Chaos",
+      "integration": "NinjaGaidenIITheDarkSwordOfChaos-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "951a19474a1d9c2984f3d966fbc41c0f0360105e"
+      ],
+      "cases": {
+        "act-1-1-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage": {
+                "address": 126,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 3000,
+            "frame_budget": 9000,
+            "goal": "Clear Act 1-1 of Ninja Gaiden II: The Dark Sword of Chaos by reaching the end of the opening stage to advance to Act 1-2.",
+            "reference_frames": 3895
+          }
+        }
+      }
+    },
+    "ninja-gaiden-iii-the-ancient-ship-of-doom": {
+      "title": "Ninja Gaiden III: The Ancient Ship of Doom",
+      "integration": "NinjaGaidenIIITheAncientShipOfDoom-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "503b64a28e0ead2ee7312a46a4646b334a899846"
+      ],
+      "cases": {
+        "act-1-1-clear": {
+          "scenario": {
+            "retro_data": {
+              "level": {
+                "address": 95,
+                "type": "|u1"
+              }
+            },
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 3000,
+            "frame_budget": 9000,
+            "goal": "Clear Act 1-1 of Ninja Gaiden III: The Ancient Ship of Doom by traversing the fortress exterior to advance to Act 1-2.",
+            "reference_frames": 838
+          }
+        }
+      }
+    },
+    "pac-man": {
+      "title": "Pac-Man",
+      "integration": "PacManNamco-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "92c3361b9e3b28a51fd30e7845c988a6d576ee65"
+      ],
+      "cases": {
+        "maze-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "dots_left": {
+                "address": 106,
+                "type": "|u1"
+              }
+            },
+            "metric": "dots_left",
+            "metric_mode": "eq",
+            "target": 0,
+            "progress_metric": "dots_left",
+            "progress_mode": "drop",
+            "progress_target": 192,
+            "frame_budget": 9000,
+            "goal": "Clear Maze 1 of Pac-Man by eating every pellet in the maze without losing all lives.",
+            "reference_frames": 3631
+          }
+        }
+      }
+    },
+    "punch-out": {
+      "title": "Punch-Out!!",
+      "integration": "PunchOut-Nes-v0",
+      "tier": "stable",
+      "start_state": "Match1",
+      "rom_sha1": [
+        "fa6222e73f910010b9cacf023d575e7e7b94e84a"
+      ],
+      "cases": {
+        "match-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "opponent_knockdowns": {
+                "address": 970,
+                "type": "|u1"
+              }
+            },
+            "metric": "opponent_knockdowns",
+            "target": 3,
+            "progress_metric": "opponent_knockdowns",
+            "progress_target": 3,
+            "frame_budget": 9000,
+            "reference_frames": 4864,
+            "goal": "Win the opening Minor Circuit bout against Glass Joe in Punch-Out!! by scoring 3 knockdowns for a TKO victory."
+          }
+        }
+      }
+    },
+    "snake-rattle-n-roll": {
+      "title": "Snake Rattle 'n' Roll",
+      "integration": "SnakeRattleNRoll-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "4ad06ed3fcab7cfebc7dc23e75c7b599928a889a"
+      ],
+      "cases": {
+        "level-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "level": {
+                "address": 170,
+                "type": "|u1"
+              },
+              "snake_length": {
+                "address": 98,
+                "type": "|u1"
+              }
+            },
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "snake_length",
+            "progress_target": 8,
+            "frame_budget": 9000,
+            "goal": "Clear Level 1 of Snake Rattle 'n' Roll by eating Nibbley Pibbleys, weighing in on the scale, and entering the exit door.",
+            "reference_frames": 2901
+          }
+        }
+      }
+    },
+    "super-c": {
+      "title": "Super C",
+      "integration": "SuperC-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "b630af147818fa61a1b45551f35c4fb4bc1357aa"
+      ],
+      "cases": {
+        "area-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "level": {
+                "address": 80,
+                "type": "|u1"
+              }
+            },
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 5000,
+            "frame_budget": 12000,
+            "goal": "Clear Area 1 of Super C by fighting across the jungle landing zone and destroying the helicopter boss.",
+            "reference_frames": 7223
+          }
+        }
+      }
+    },
+    "super-mario-bros-2": {
+      "title": "Super Mario Bros. 2",
+      "integration": "SuperMarioBros2-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1-1",
+      "rom_sha1": [
+        "43ac7c7aaf1846ead7b544302bb9131e4964fd32"
+      ],
+      "cases": {
+        "first-stage": {
+          "scenario": {
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "area",
+            "progress_target": 6,
+            "goal": "Complete the opening stage and advance the game by at least one stage.",
+            "frame_budget": 8000,
+            "reference_frames": 6667
+          }
+        }
+      }
+    },
+    "teenage-mutant-ninja-turtles": {
+      "title": "Teenage Mutant Ninja Turtles",
+      "integration": "TeenageMutantNinjaTurtles-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "b239c2d48e84ca676dee4461d4d6a1f77f34255d"
+      ],
+      "cases": {
+        "area-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "area": {
+                "address": 72,
+                "type": "|u1"
+              }
+            },
+            "metric": "area",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 2000,
+            "frame_budget": 12000,
+            "goal": "Clear Area 1 of Teenage Mutant Ninja Turtles by defeating Bebop and rescuing April to advance to Area 2.",
+            "reference_frames": 10509
+          }
+        }
+      }
+    },
+    "teenage-mutant-ninja-turtles-ii-the-arcade-game": {
+      "title": "Teenage Mutant Ninja Turtles II: The Arcade Game",
+      "integration": "TeenageMutantNinjaTurtlesIITheArcadeGame-Nes-v0",
+      "tier": "stable",
+      "start_state": "1Player.Leo.Level1",
+      "rom_sha1": [
+        "dee9cf8dcc91de3f9c65181a07e7e84f7570363d"
+      ],
+      "cases": {
+        "scene-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "level": {
+                "address": 66,
+                "type": "|u1"
+              }
+            },
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 50,
+            "frame_budget": 16000,
+            "goal": "Clear Scene 1 (Burning Building) of Teenage Mutant Ninja Turtles II: The Arcade Game by defeating Rocksteady.",
+            "reference_frames": 13450
+          }
+        }
+      }
+    },
+    "teenage-mutant-ninja-turtles-iii-the-manhattan-project": {
+      "title": "Teenage Mutant Ninja Turtles III: The Manhattan Project",
+      "integration": "TeenageMutantNinjaTurtlesIIITheManhattanProject-Nes-v0",
+      "tier": "stable",
+      "start_state": "1Player.Leo.Level1",
+      "rom_sha1": [
+        "b3228341c41edd6751af37fd3dc83b07899a6d55"
+      ],
+      "cases": {
+        "scene-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "level": {
+                "address": 88,
+                "type": "|u1"
+              }
+            },
+            "metric": "level",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 5000,
+            "frame_budget": 21000,
+            "goal": "Clear Scene 1 (Florida Beach) of Teenage Mutant Ninja Turtles III: The Manhattan Project by defeating Rocksteady.",
+            "reference_frames": 18123
+          }
+        }
+      }
+    },
+    "the-legend-of-zelda": {
+      "title": "The Legend of Zelda",
+      "integration": "LegendOfZeldaPRG0-Nes",
+      "tier": "experimental",
+      "start_state": "start",
+      "rom_sha1": [
+        "a12d74c73a0481599a5d832361d168f4737bbcf6"
+      ],
+      "cases": {
+        "dungeon-one-clear": {
+          "scenario": {
+            "metric": "triforce_pieces",
+            "target": 1,
+            "progress_metric": "current_sword",
+            "progress_target": 2,
+            "frame_budget": 18000,
+            "goal": "Obtain the wooden sword, enter Level 1 (The Eagle), defeat Aquamentus, and claim the first Triforce piece in The Legend of Zelda.",
+            "reference_frames": 8293
+          }
+        }
+      }
+    },
+    "vice-project-doom": {
+      "title": "Vice: Project Doom",
+      "integration": "ViceProjectDoom-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "7c6b67ac78b39c6610c27eed0c54b836d7034847"
+      ],
+      "cases": {
+        "stage-1-1-clear": {
+          "scenario": {
+            "retro_data": {
+              "stage_clear": {
+                "address": 875,
+                "type": "|u1"
+              }
+            },
+            "metric": "stage_clear",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 18000,
+            "frame_budget": 9000,
+            "reference_frames": 3417,
+            "goal": "Clear Stage 1-1 (Highway Chase) of Vice: Project Doom by destroying the armored truck boss at the end of the highway."
+          }
+        }
+      }
+    },
+    "wrecking-crew": {
+      "title": "Wrecking Crew",
+      "integration": "WreckingCrew-Nes-v0",
+      "tier": "stable",
+      "start_state": "Level1",
+      "rom_sha1": [
+        "dee513dad7223cfc81bcd859d0aac6746349cb25"
+      ],
+      "cases": {
+        "phase-one-clear": {
+          "scenario": {
+            "retro_data": {
+              "phase": {
+                "address": 57,
+                "type": "|u1"
+              }
+            },
+            "metric": "phase",
+            "target": 1,
+            "progress_metric": "score",
+            "progress_target": 100,
+            "frame_budget": 7200,
+            "reference_frames": 4588,
+            "goal": "Clear Phase 1 of Wrecking Crew by demolishing every breakable wall, ladder, and bomb target to advance to Phase 2."
+          }
+        }
+      }
+    }
+  }
+}

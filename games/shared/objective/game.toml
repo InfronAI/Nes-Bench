@@ -1,0 +1,32 @@
+scenario_files = ["environment/scenario.json", "tests/scenario.json"]
+
+[defaults]
+task_version = "3.0.0"
+seed = 0
+
+[files]
+"environment/Dockerfile" = "../agent.Dockerfile"
+"environment/CONTROLLER.md" = "../CONTROLLER.md"
+"environment/play.py" = "../play.py"
+"environment/controller_overlay.py" = "../controller_overlay.py"
+"environment/nes.py" = "../nes.py"
+"environment/policy.py" = "../policy.py"
+"environment/game.py" = "game.py"
+"environment/requirements.txt" = "../requirements.txt"
+"environment/game-requirements.txt" = "game-requirements.txt"
+"environment/game.nes" = "../../$game/game.nes"
+"environment/ROM-LICENSE.txt" = "../../$game/ROM-LICENSE.txt"
+"tests/Dockerfile" = "../verifier.Dockerfile"
+"tests/verify.py" = "../verify.py"
+"tests/scoring.py" = "scoring.py"
+"tests/test.sh" = "../test.sh"
+"tests/controller_overlay.py" = "../controller_overlay.py"
+"tests/nes.py" = "../nes.py"
+"tests/policy.py" = "../policy.py"
+"tests/game.py" = "game.py"
+"tests/requirements.txt" = "../requirements.txt"
+"tests/game-requirements.txt" = "game-requirements.txt"
+"tests/game.nes" = "../../$game/game.nes"
+"tests/ROM-LICENSE.txt" = "../../$game/ROM-LICENSE.txt"
+"solution/solve.sh" = "../solve.sh"
+"solution/actions.json" = "../../$game/oracles/$case.json"

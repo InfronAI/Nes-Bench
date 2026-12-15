@@ -1,0 +1,32 @@
+title = "Tetris (NES)"
+scenario_files = ["environment/scenario.json", "tests/scenario.json"]
+
+[defaults]
+game = "tetris"
+
+[files]
+"environment/Dockerfile" = "../shared/agent.Dockerfile"
+"tests/Dockerfile" = "../shared/verifier.Dockerfile"
+"environment/CONTROLLER.md" = "../shared/CONTROLLER.md"
+"environment/play.py" = "../shared/play.py"
+"tests/verify.py" = "../shared/verify.py"
+"tests/scoring.py" = "../shared/objective/scoring.py"
+"environment/controller_overlay.py" = "../shared/controller_overlay.py"
+"tests/controller_overlay.py" = "../shared/controller_overlay.py"
+"tests/test.sh" = "../shared/test.sh"
+"solution/solve.sh" = "../shared/solve.sh"
+"solution/actions.json" = "oracles/$case.json"
+"tests/game.py" = "template/environment/game.py"
+"tests/game-requirements.txt" = "template/environment/game-requirements.txt"
+"environment/nes.py" = "../shared/nes.py"
+"environment/policy.py" = "../shared/policy.py"
+"environment/requirements.txt" = "../shared/requirements.txt"
+"tests/nes.py" = "../shared/nes.py"
+"tests/policy.py" = "../shared/policy.py"
+"tests/requirements.txt" = "../shared/requirements.txt"
+
+[packaged_rom]
+distribution = "gym-tetris"
+version = "4.0.0"
+path = "gym_tetris/_roms/Tetris.nes"
+sha256 = "acab10f2dbad4d4ef5d56b31cd4cea208bb6e2e2c5dba5eb339d711ec04e3535"

@@ -1,0 +1,38 @@
+{
+  "4-lines": {
+    "scenario": {
+      "case": "4-lines",
+      "seed": 11,
+      "target_lines": 4,
+      "frame_budget": 2500,
+      "reference_frames": 692
+    }
+  },
+  "8-lines": {
+    "scenario": {
+      "case": "8-lines",
+      "seed": 29,
+      "target_lines": 8,
+      "frame_budget": 5000,
+      "reference_frames": 1424
+    }
+  },
+  "12-lines": {
+    "scenario": {
+      "case": "12-lines",
+      "seed": 71,
+      "target_lines": 12,
+      "frame_budget": 7500,
+      "reference_frames": 2288
+    }
+  },
+  "16-lines": {
+    "scenario": {
+      "case": "16-lines",
+      "seed": 131,
+      "target_lines": 16,
+      "frame_budget": 10000,
+      "reference_frames": 2756
+    }
+  }
+}

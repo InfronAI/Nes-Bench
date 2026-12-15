@@ -1,0 +1,25 @@
+title = "Super Mario Bros."
+scenario_files = ["environment/scenario.json", "tests/scenario.json"]
+
+[defaults]
+frame_budget = 4800
+
+[files]
+"environment/nes.py" = "../shared/nes.py"
+"tests/nes.py" = "../shared/nes.py"
+"environment/game.py" = "template/environment/game.py"
+"tests/game.py" = "template/environment/game.py"
+"environment/policy.py" = "../shared/policy.py"
+"tests/policy.py" = "../shared/policy.py"
+"environment/controller_overlay.py" = "../shared/controller_overlay.py"
+"tests/controller_overlay.py" = "../shared/controller_overlay.py"
+"tests/verify.py" = "../shared/verify.py"
+"tests/scoring.py" = "template/tests/scoring.py"
+"tests/requirements.txt" = "template/environment/requirements.txt"
+"solution/actions.json" = "oracles/$case.json"
+
+[packaged_rom]
+distribution = "gym-super-mario-bros"
+version = "9.1.0"
+path = "gym_super_mario_bros/_roms/super-mario-bros.nes"
+sha256 = "ec299b990e8bfee8ba46e3f61d63b2e1ae5b8a2e431de84e2e4bbd692dc53586"

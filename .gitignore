@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.DS_Store
+.ruff_cache/
+/tasks/
+/jobs/
+/roms/
+# Regenerate platform task directories with python -m workbench build-release.
+/release/harbor-hub/*/
+/release/huggingface/*/

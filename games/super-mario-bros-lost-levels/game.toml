@@ -1,0 +1,13 @@
+title = "Super Mario Bros. The Lost Levels"
+extends = "../shared/mario-variants"
+
+[defaults]
+seed = 0
+stage = "1-1"
+env_id = "SuperMarioBros2-1-1-v0"
+
+[packaged_rom]
+distribution = "gym-super-mario-bros"
+version = "9.1.0"
+path = "gym_super_mario_bros/_roms/super-mario-bros-lost-levels.nes"
+sha256 = "d133358f74e8ac78b7f61259866428770da6b84bf5dcd3645e47fc962c5ba45f"

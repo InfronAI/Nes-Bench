@@ -1,0 +1,397 @@
+[dataset]
+name = "infronai/nes-bench"
+version = "1.0.0"
+description = "Evaluate NES controllers on 93 fixed-start tasks with independent emulator replay."
+keywords = ["nes", "agent-evaluation", "game-control", "harbor"]
+
+[[tasks]]
+name = "infronai/adventure-island-ii-fern-island-clear"
+digest = "sha256:5a324452127b26ce9c1be7437862fba938153aa6ce36adb98e3500589fb362ed"
+
+[[tasks]]
+name = "infronai/balloon-fight-phase-one-clear"
+digest = "sha256:a8668610187c43f663ce8a754628f4c25ce9ffa193a39ef27251714d259ae46e"
+
+[[tasks]]
+name = "infronai/batman-the-video-game-stage-1-1-clear"
+digest = "sha256:66ade1952170d5fb175ac797aa7e4b135c2958afead509ac7f45fd2574a10b0a"
+
+[[tasks]]
+name = "infronai/battle-city-stage-one-clear"
+digest = "sha256:f009799bd749cb88e68b70a9ae4bebda504682b917bc2ba68b447442d9fb943c"
+
+[[tasks]]
+name = "infronai/battletoads-stage-one-clear"
+digest = "sha256:12aac710a6238dfd8cbc892f3ddf608b10f0bc8e362bdba4261a18a847ded54d"
+
+[[tasks]]
+name = "infronai/bubble-bobble-round-one-clear"
+digest = "sha256:96d5dc021ec80813cd595cd8fdc5978f2c938b6a13ab9e8d3c66f5caf88bb972"
+
+[[tasks]]
+name = "infronai/bubble-bobble-round-two-clear"
+digest = "sha256:7ec639dfc3569374a970e0aa9b37de9ea9daeb40411fea982f57a539519b4e83"
+
+[[tasks]]
+name = "infronai/castlevania-iii-draculas-curse-stage-one-clear"
+digest = "sha256:94ebcd3829f656b373805e4a1c767c0c313ecd42d09320f9dd6c531bf5c92cfc"
+
+[[tasks]]
+name = "infronai/castlevania-stage-one-clear"
+digest = "sha256:e99da5b1bad76a5924d9327d8ff9d5646e167dc7e7c715f25eae0cdefa32bc5e"
+
+[[tasks]]
+name = "infronai/cobra-triangle-stage-one-clear"
+digest = "sha256:173043fc546ffdac1ef6e84a51a5242707508e22431565e45582a874925b3254"
+
+[[tasks]]
+name = "infronai/concentration-room-clear-10-cards"
+digest = "sha256:38eaad4a432e15f9276ef174a4fce19a3eb45dd8cbe07bcd4fbe1cb9be88c808"
+
+[[tasks]]
+name = "infronai/concentration-room-clear-20-cards"
+digest = "sha256:1ea42755318192f0e3cd530bde2b9b25fdde5e4f6d9c686c362b9c2df45a3b05"
+
+[[tasks]]
+name = "infronai/contra-base-one-clear"
+digest = "sha256:0fdd82dad1996841d8d1a0b8207571de50e56e0641cfb331edfb60582ea40e67"
+
+[[tasks]]
+name = "infronai/contra-jungle-clear"
+digest = "sha256:f12f135d7d970eec888cf53cb64899e9b03652cce96fc90a42d34c37276d6e36"
+
+[[tasks]]
+name = "infronai/dig-dug-ii-round-one-clear"
+digest = "sha256:3fffab1b95d410f55f29184ae297eeb3806fbec5bce690a82868934fdfe0ee8a"
+
+[[tasks]]
+name = "infronai/donkey-kong-3-round-one-clear"
+digest = "sha256:7eb3293b57db650a0c2daffbef52a437e70fe520c7aeaf1ddb5973c9908341ab"
+
+[[tasks]]
+name = "infronai/donkey-kong-jr-stage-one-clear"
+digest = "sha256:e72610f48e891b3395b496f7a40d045bb6a069096b44282092c88021c2a41ea2"
+
+[[tasks]]
+name = "infronai/donkey-kong-stage-one-clear"
+digest = "sha256:96c6e7788bf34cf3fff2384183905a421f6761c21905d61642634278c9ac9265"
+
+[[tasks]]
+name = "infronai/double-dragon-ii-the-revenge-mission-one-clear"
+digest = "sha256:b88c690e0667cc7bb2a2e37cff2b3fd4cb27779e8180c7cdac5a91242496cb5a"
+
+[[tasks]]
+name = "infronai/double-dragon-mission-one-clear"
+digest = "sha256:00387c61b06c9205b63894dbe8e3f3f6efc0d1ce1e665b349ddd2500e057bb7e"
+
+[[tasks]]
+name = "infronai/dragon-warrior-level-two"
+digest = "sha256:93bd7a8a587b6837a191dade8e4eb3472829dc5e41f0fb2d85e11baaab4071bb"
+
+[[tasks]]
+name = "infronai/final-fantasy-level-two"
+digest = "sha256:a88aa9e68193d172df14a339c317b684a7b104db7acb15a00fddb7e7b8377a8e"
+
+[[tasks]]
+name = "infronai/from-below-kraken-4-lines"
+digest = "sha256:b551bea9b4d7de9b931661abb949e2787fc25e3e52a05323764c3504702399d7"
+
+[[tasks]]
+name = "infronai/from-below-kraken-8-lines"
+digest = "sha256:cbf5c77922b48ba4bb20e5dcf133e3ec44d6c8d32e9a23bc6e1019c0f8eaf9ef"
+
+[[tasks]]
+name = "infronai/galaga-stage-one-clear"
+digest = "sha256:26998b896ee4ad97eaaec89073c98706855631aab74ca8cf6ec8f652820c8fdf"
+
+[[tasks]]
+name = "infronai/ghostsn-goblins-stage-one-clear"
+digest = "sha256:0cd708eefb834048858e383e32f074ecc8c404836d7c1288c6195428563c806d"
+
+[[tasks]]
+name = "infronai/gradius-ii-stage-one-clear"
+digest = "sha256:b01c67ea9767c9d9b191bd09e5751baa78170a5ecabdaf621c08ee8335915e7b"
+
+[[tasks]]
+name = "infronai/gradius-stage-one-clear"
+digest = "sha256:2a0dcb779833e443956ad6aa9fd1bf90ac6633061e7ec0c0f7532eccbb628284"
+
+[[tasks]]
+name = "infronai/ice-climber-mountain-one-clear"
+digest = "sha256:8b362d5d5c5f80f885a0eb0fb6b94e1a96351e1ff75c87174d18ebfc8dd63311"
+
+[[tasks]]
+name = "infronai/kid-icarus-stage-1-1-clear"
+digest = "sha256:d15cf9be6ef9a8bea9293ba5aded53b3cf7589b2c55d11d24e5e7908612e175c"
+
+[[tasks]]
+name = "infronai/kirbys-adventure-stage-1-1-clear"
+digest = "sha256:6aa6bc7ae70fb84ad92e83b47ba243d0cd571c819dd91ec1f714f95808ee7c1d"
+
+[[tasks]]
+name = "infronai/kung-fu-floor-one-clear"
+digest = "sha256:4ff02b3cdc8fd08b93ef7fe63052d6a9276275467b26cba0a5c3f4b002b2a3bc"
+
+[[tasks]]
+name = "infronai/life-force-stage-one-clear"
+digest = "sha256:a7f04c87b8e54724b2af80ba4353423aa2a3ca5e7825dacaea20bc10f3fb14e1"
+
+[[tasks]]
+name = "infronai/mario-1-1"
+digest = "sha256:8ff692cfb1bdd3723eb8735f4b14f96df212fb1689ab07d7a4745931c4dd7342"
+
+[[tasks]]
+name = "infronai/mario-1-2"
+digest = "sha256:a3f7f26ca1172122b388d1f6ddbec957cd8a6a84af00b16cfb8bf8ee0f084b3b"
+
+[[tasks]]
+name = "infronai/mario-1-3"
+digest = "sha256:78838634949ebadd90d9b8ce2b0f5606ca16bf6e120973881a33939e44d96ac4"
+
+[[tasks]]
+name = "infronai/mario-1-4"
+digest = "sha256:b3e227b3e41b4f6bd6b74ffd7757cffeab906020e2661e21a22d1d8a7819533e"
+
+[[tasks]]
+name = "infronai/mario-2-1"
+digest = "sha256:e2a3921eca75161c80e1b2894f5e04336bd0a9cae0b7e826cb1b8dfc097b1224"
+
+[[tasks]]
+name = "infronai/mario-2-2"
+digest = "sha256:c7636acd1abf30f130631adc5c12ee23c457b1e2bd963c37f1356a0ca227c402"
+
+[[tasks]]
+name = "infronai/mario-2-3"
+digest = "sha256:49525fa3667428937bf71b7e1c198e8a3ffd28bb5acd68c2db06adf402a332c5"
+
+[[tasks]]
+name = "infronai/mario-2-4"
+digest = "sha256:1c282c68ace1d085fd72c8aad3fead8c86f41e7530f807c7c445b6bf84cdfe56"
+
+[[tasks]]
+name = "infronai/mario-3-1"
+digest = "sha256:beb12526c5fecde3241b174206737bba0c90183df78636f8738307ec9c19460e"
+
+[[tasks]]
+name = "infronai/mario-3-2"
+digest = "sha256:b498f18c0953a012a7f27562c7377ee8947eac0cc6188309751a57196fe206b3"
+
+[[tasks]]
+name = "infronai/mario-3-3"
+digest = "sha256:2445cd97e938cad0dcf1f34e2588112c3a19dd9e543af07118433ee1975d65c5"
+
+[[tasks]]
+name = "infronai/mario-3-4"
+digest = "sha256:694ba899106e7b7a0b2fb5b34be7b785de6f8b5f6588f62931ebc424fccdfad7"
+
+[[tasks]]
+name = "infronai/mario-4-1"
+digest = "sha256:103a9cdad354e98ac9d05338ab8cef3e4ee6ab6e9b9670abd40297a388ce6393"
+
+[[tasks]]
+name = "infronai/mario-4-2"
+digest = "sha256:436a1854c9cf2f7cb988e3bb627068b4a84ba798a392cfc12c70a187e630faba"
+
+[[tasks]]
+name = "infronai/mario-4-3"
+digest = "sha256:d4dd237fba018e8d345509b751369523d36c6ef6c8d28b76f7ccbd4b3eb13823"
+
+[[tasks]]
+name = "infronai/mario-4-4"
+digest = "sha256:b7e9cba72c2d5a8340dbad405c93c059169a783c8b04362e5d6891da96eefde1"
+
+[[tasks]]
+name = "infronai/mario-5-1"
+digest = "sha256:ca438b17fe5e6064013666d29630d0df608a4f1fd3799b833e631f7d9d8f3cef"
+
+[[tasks]]
+name = "infronai/mario-5-2"
+digest = "sha256:850c32037344822569a7303675748fbcf700d12e69895f5f6457bd332c3d1d0a"
+
+[[tasks]]
+name = "infronai/mario-5-3"
+digest = "sha256:9f0f3057b7d5c8805e6a848f0c38eac839aa207f9f1ae0cdb7f4fbf26cb91d90"
+
+[[tasks]]
+name = "infronai/mario-5-4"
+digest = "sha256:d18faba6403b95e11be995a3a273defc12b7bdcfbc5c9650a531d37f29116e0c"
+
+[[tasks]]
+name = "infronai/mario-6-1"
+digest = "sha256:a81157c8f874e9309eed996598d107f2bdb640dcd6d568a482e7ff7334492483"
+
+[[tasks]]
+name = "infronai/mario-6-2"
+digest = "sha256:8c1a2b6053cf7417c33b4eb116ae680d6062c86b752386767bda236127c4ffec"
+
+[[tasks]]
+name = "infronai/mario-6-3"
+digest = "sha256:54f129af1b08cffa1f62426eccdb9dc554aaaca33634507bfb2fbb594e4242bc"
+
+[[tasks]]
+name = "infronai/mario-6-4"
+digest = "sha256:ea7fb4affb3141e82d5573aeaa320c2f663b6c17d8c59a7761184860af3b0354"
+
+[[tasks]]
+name = "infronai/mario-7-1"
+digest = "sha256:eaa1cd1880df7ecbc7992cc0d72787f7383f430a2df2b9c25628ca83d8b6f702"
+
+[[tasks]]
+name = "infronai/mario-7-2"
+digest = "sha256:47a3fa256fbb050e0ce2938a412c07f79b5f6be0cc181b08c83adb812e47c47d"
+
+[[tasks]]
+name = "infronai/mario-7-3"
+digest = "sha256:105dc39032468d725a1723a30f756376ecfae8b3fd9413f8abb2a10919f2c718"
+
+[[tasks]]
+name = "infronai/mario-7-4"
+digest = "sha256:5eebdcc261abc232721add3094a0efd71cc719684d257f51dad89f96d8b63a54"
+
+[[tasks]]
+name = "infronai/mario-8-1"
+digest = "sha256:2e7bfa96f097572d593f20a409bf07135e9a1ff54516f84f4b56bb34487ae4ce"
+
+[[tasks]]
+name = "infronai/mario-8-2"
+digest = "sha256:8cd59a81eccf7d4638c888e87eb958af22cd543a9f891953cda80cc0bb191506"
+
+[[tasks]]
+name = "infronai/mario-8-3"
+digest = "sha256:d8f932b58283d9bca75d67456a89e559027fbf8443820b32d703bbac6bab56a5"
+
+[[tasks]]
+name = "infronai/mario-8-4"
+digest = "sha256:32ad374eaa55b6165e1fd47f8ffb509599e424a9c48898552fb8beeeb4d3039d"
+
+[[tasks]]
+name = "infronai/mario-bros-phase-one-clear"
+digest = "sha256:5a30829f08645a1dba04f0037853f89573aeaad2313ae10f46fdcad97567fe19"
+
+[[tasks]]
+name = "infronai/mega-man-2-stage-one-clear"
+digest = "sha256:8f68dd8b97f8fc2f0c498b0be5dc63eb634f5a5aa8d139dab5dc01864a5b82a0"
+
+[[tasks]]
+name = "infronai/mega-man-stage-one-clear"
+digest = "sha256:75ad3ce6217fdbc6195f60a4c319aa0722df687c1d61038e95f213c964afc62e"
+
+[[tasks]]
+name = "infronai/metroid-kraid-clear"
+digest = "sha256:4076c757170f97bfdae4ec5b6ee936e257db8070504e7f34061d4acab7b8f2eb"
+
+[[tasks]]
+name = "infronai/mighty-final-fight-round-one-clear"
+digest = "sha256:dd856b7e05ce8fd33748295a8cbeb69ac6fc93ba2f0f00999e8742df6fe03a76"
+
+[[tasks]]
+name = "infronai/ninja-gaiden-act-1-1-clear"
+digest = "sha256:ec5bc2c82b500af70d13a7e5dd62f3c3dc554017a8042f84e506d7ed5cdd2065"
+
+[[tasks]]
+name = "infronai/ninja-gaiden-ii-the-dark-sword-of-chaos-act-1-1-clear"
+digest = "sha256:54b4a74e6aec78c549a7f2a95714be9ea0e4f41f5855701c5d5a197088275fff"
+
+[[tasks]]
+name = "infronai/ninja-gaiden-iii-the-ancient-ship-of-doom-act-1-1-clear"
+digest = "sha256:643a8289ece5fef4c520f3658a73cbbcf738afc03c81d21757e608fce875f40d"
+
+[[tasks]]
+name = "infronai/nova-the-squirrel-world-1-1-clear"
+digest = "sha256:359aee7cdbc3d3e551b9b4999ccb0452ee9aae82da33fb4942f3a75ba3351df1"
+
+[[tasks]]
+name = "infronai/pac-man-maze-one-clear"
+digest = "sha256:e99d2fca7d20a7e62425914c4d35e08328b6665b0680cf0ea944180b4c3cb294"
+
+[[tasks]]
+name = "infronai/punch-out-match-one-clear"
+digest = "sha256:45fb79974c44522e42724b035639e45eff580ac3616e5a502519418d72b83695"
+
+[[tasks]]
+name = "infronai/sliding-blaster-stage-1-clear"
+digest = "sha256:9919f89108c04c136142d320bf899963da9350d257eea3ac256e8addc44601c4"
+
+[[tasks]]
+name = "infronai/snake-rattle-n-roll-level-one-clear"
+digest = "sha256:fb95fbeac7f7fd25529cf3e29c2a1e9632799360aebd36b2023f6a8817adc414"
+
+[[tasks]]
+name = "infronai/super-c-area-one-clear"
+digest = "sha256:d4a86ddd49dee380e536951af3e373f8c9a0fb382a1ab657ce3b1cb8a9a0035f"
+
+[[tasks]]
+name = "infronai/super-mario-bros-2-first-stage"
+digest = "sha256:2b56a4be71726b30686749d2104821f83a9bfdd89c8ae1e32a21e574f84b6c24"
+
+[[tasks]]
+name = "infronai/super-mario-bros-3-world-1-1-clear"
+digest = "sha256:9e083c2dc2cae24088e6f9e4d8028c9572f9e6ba767590edf3bc9e942b8a22c4"
+
+[[tasks]]
+name = "infronai/super-mario-bros-3-world-1-2-clear"
+digest = "sha256:413e43704e515eb14303e78421f3f5793bc2957e8ea32be04af5fd940bd5bbb7"
+
+[[tasks]]
+name = "infronai/super-mario-bros-lost-levels-world-1-1-clear"
+digest = "sha256:8c33f2a56efed27f344932b25b19a209673164654b54d8a30bb9af502155d97b"
+
+[[tasks]]
+name = "infronai/teenage-mutant-ninja-turtles-area-one-clear"
+digest = "sha256:8c5ac6a71ef83f9c172d42c228783e0675f8e1791cbcdad810dea2186e6b3593"
+
+[[tasks]]
+name = "infronai/teenage-mutant-ninja-turtles-ii-the-arcade-game-scene-one-clear"
+digest = "sha256:4da9f8726fee81a6d78210e0ea88cfadeb1e109773d5153384275907998e6641"
+
+[[tasks]]
+name = "infronai/teenage-mutant-ninja-turtles-iii-the-manhattan-project-scene-one-clear"
+digest = "sha256:a11623d6b542711e9bcf708673731a739838f8fe7ba146751a2dea28f00ddffd"
+
+[[tasks]]
+name = "infronai/tetris-12-lines"
+digest = "sha256:22e57f3a0ab4aaf3c7e2d4b6d590057a1131ffe882c40a2c3004ad9271117d8b"
+
+[[tasks]]
+name = "infronai/tetris-16-lines"
+digest = "sha256:843779862719ce9ef6e57401b25184b218a133bad3c5a96ee54477a3f6e37c32"
+
+[[tasks]]
+name = "infronai/tetris-4-lines"
+digest = "sha256:b424948ffbdf1db168263d59911eab927879f361c794fdc9a130e8061f6a2ced"
+
+[[tasks]]
+name = "infronai/tetris-8-lines"
+digest = "sha256:229cb3842c6d127636192aefe07dfa9366f72f5cc32b586aa89ec9e9973d1fdd"
+
+[[tasks]]
+name = "infronai/the-legend-of-zelda-dungeon-one-clear"
+digest = "sha256:4fb3c270e018aa99aade11664f568c3c43aab613341a6ec6e8fa4630f6ee44cd"
+
+[[tasks]]
+name = "infronai/vice-project-doom-stage-1-1-clear"
+digest = "sha256:38967708954a7f03c593316d1b575b31c1ecb9220494bb1a00edeab4b3cf3933"
+
+[[tasks]]
+name = "infronai/wrecking-crew-phase-one-clear"
+digest = "sha256:f30f0bc54ec88b8a239edf13929265e2d1139927229c862ee15463291a2d5dfb"
+
+[[files]]
+path = "LICENSE"
+digest = "sha256:bbda759acd06cb34aef0c0b771c3e63d61062fd8dd74e7776139a040e9293bd1"
+
+[[files]]
+path = "ROM-SOURCES.md"
+digest = "sha256:908020db4a6fbe6d03548e47a9bb06a7fbfd27cb82d1be82de2252260eb87a68"
+
+[[files]]
+path = "prepare.py"
+digest = "sha256:aaed5412238eacaa0f98688bd41976e2da245b3e1dbb64f074e2744ad0a8b81a"
+
+[[files]]
+path = "baselines.py"
+digest = "sha256:770aabe7346043a72c7a6e6ea7c73db6307394c1994bb6472f7e8153734f8a79"
+
+[[files]]
+path = "task-index.csv"
+digest = "sha256:50a557b48c93bf80cd928b7332cfc3a26a2ecdfa995bcef1a81e3aee11a5d2ee"

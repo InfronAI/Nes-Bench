@@ -1,0 +1,10 @@
+{
+  "world-1-1-clear": {
+    "scenario": {
+      "target": 220,
+      "frame_budget": 7200,
+      "reference_frames": 3471,
+      "goal": "Clear World 1-1 of Nova the Squirrel by traversing both areas and entering the Exit door to advance to Level 1-2."
+    }
+  }
+}

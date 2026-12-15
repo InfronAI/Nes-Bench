@@ -1,0 +1,8 @@
+NES-Bench component licenses
+
+The MIT license below applies to the original NES-Bench code, documentation
+and project-authored reference controllers. It conveys no rights in the
+bundled game ROMs, third-party code, graphics, music, trademarks or other
+game content. These remain subject to their respective owners' rights and
+licenses. Consult ROM-SOURCES.md and the applicable ROM-LICENSE.txt files.
+Obtain the necessary rights before sharing a package or container image.

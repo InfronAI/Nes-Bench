@@ -1,0 +1,24 @@
+{
+  "world-1-1-clear": {
+    "scenario": {
+      "clear_mode": "stage",
+      "frame_budget": 3600,
+      "reference_frames": 1710,
+      "target": 2700,
+      "min_clear_distance": 2000,
+      "goal": "Clear Super Mario Bros. 3 World 1-1 by reaching the goal roulette box and returning to the overworld map alive without losing the life."
+    }
+  },
+  "world-1-2-clear": {
+    "scenario": {
+      "stage": "1-2",
+      "env_id": "SuperMarioBros3-1-2-v0",
+      "clear_mode": "stage",
+      "frame_budget": 3600,
+      "reference_frames": 1318,
+      "target": 2000,
+      "min_clear_distance": 1500,
+      "goal": "Clear Super Mario Bros. 3 World 1-2 by reaching the goal roulette box and returning to the overworld map alive without losing the life."
+    }
+  }
+}
