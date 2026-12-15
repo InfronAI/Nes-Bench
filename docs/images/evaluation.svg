@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="344" viewBox="0 0 1120 344" role="img" aria-labelledby="title desc">
+  <title id="title">From a game objective to a verified score</title>
+  <desc id="desc">The agent submits inputs or a policy. An independent emulator checks the goal and records a replay. The Tetris reference solution cleared four lines in 692 frames for a reward of 0.925.</desc>
+  <style>
+    text{font-family:"General Sans",Arial,sans-serif;text-anchor:middle;fill:#454B54;font-size:19px}
+    .heading{font-size:23px;font-weight:700;fill:#002461}
+    .example{fill:white;font-size:19px;font-weight:600}
+    .line{stroke:#0040FF;stroke-width:4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+  </style>
+  <rect width="1120" height="344" rx="18" fill="#F1F5FB"/>
+  <path fill="#002461" d="M0 240h1120v86q0 18-18 18H18Q0 344 0 326Z"/>
+  <g class="line">
+    <path id="arrow" d="M236 72h80m-12-12 12 12-12 12M516 72h80m-12-12 12 12-12 12M796 72h80m-12-12 12 12-12 12"/>
+    <g transform="translate(140 72)">
+      <path d="M-36-32v64h72v-64"/>
+      <path fill="#0040FF" stroke="none" d="M-29 10h12v12h-12zm15 0h12v12h-12zm15 0h12v12H1zm15-15h12V7H16zm0 15h12v12H16zM-14-27h12v12h-12zm15 0h12v12H1zm-30 0h12v12h-12zm15-15h12v12h-12z"/>
+    </g>
+    <g transform="translate(420 72)">
+      <rect x="-52" y="-30" width="104" height="60" rx="10"/>
+      <path fill="#0040FF" stroke="none" d="M-32-16h11v11h11V6h-11v11h-11V6h-11V-5h11Z"/>
+      <circle cx="18" cy="8" r="6" fill="#0040FF"/><circle cx="37" cy="-4" r="6" fill="#0040FF"/>
+    </g>
+    <g transform="translate(700 72)">
+      <rect x="-46" y="-35" width="92" height="61" rx="6"/>
+      <path d="M-21 37h42M0 26v11M-17-4l12 12 23-25" stroke-width="6"/>
+    </g>
+    <g transform="translate(980 72)">
+      <path d="M-42-33v67h86"/>
+      <path d="M-22 19V3M0 19v-36M22 19v-51" stroke-width="12" stroke-linecap="butt"/>
+    </g>
+  </g>
+  <text class="heading" x="140" y="151">Set the goal</text>
+  <text x="140" y="185">Fix the starting state</text><text x="140" y="209">and frame budget.</text>
+  <text class="heading" x="420" y="151">Agent plays</text>
+  <text x="420" y="185">Submit button inputs</text><text x="420" y="209">or a control policy.</text>
+  <text class="heading" x="700" y="151">Verify the run</text>
+  <text x="700" y="185">Run the submission in</text><text x="700" y="209">a separate emulator.</text>
+  <text class="heading" x="980" y="151">Compare agents</text>
+  <text x="980" y="185">Check the reward and</text><text x="980" y="209">inspect the replay.</text>
+  <text x="560" y="273" style="fill:#C2D8FF;font-size:16px;letter-spacing:2px">TETRIS · REFERENCE RUN</text>
+  <g class="example">
+    <text class="example" x="140" y="314">4 lines in ≤ 2,500 frames</text>
+    <text class="example" x="420" y="314">90 input segments</text>
+    <text class="example" x="700" y="314">Cleared in 692 frames</text>
+    <text class="example" x="980" y="314">Reward 0.925 / 1</text>
+  </g>
+</svg>

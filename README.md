@@ -1,8 +1,20 @@
 # NES-Bench
 
-NES-Bench has three parts. Harbor tasks define and verify evaluations. The NES workbench prepares game cases and packages standalone tasks. The Web UI shows experiments and final results.
+**Can an AI agent clear a level, beat a boss, or solve a puzzle within a fixed number of frames?** NES-Bench tests agents on **93 tasks across 54 NES games**. Compare scores on the same task, then watch the replay to see where each agent gained or lost ground.
 
-The full catalog contains 93 standalone Harbor tasks across 54 NES classics. A clean setup can build 45 tasks across eight games using pinned emulator dependencies and open-licensed community cartridges. Building the full set also requires the matching cartridge files for the 46 Stable Retro games.
+![One gameplay frame from each of the 54 NES games, arranged in six rows of nine](docs/images/nes-games.png)
+
+[Identify each game in the grid](docs/gallery.md) · [Browse all 93 tasks](release/harbor-hub/task-index.csv)
+
+## How NES-Bench scores a run
+
+![An agent submits inputs or a policy. A separate emulator verifies the run and records a reward and replay. The Tetris reference solution clears four lines in 692 frames for a reward of 0.925 out of 1.](docs/images/evaluation.svg)
+
+In the [Tetris reference run](release/verification.csv), the verifier awarded **0.50** for completion, **0.35** for progress and **0.075** for efficiency. The replay and frame-by-frame input trace let you inspect how the agent played. Compare rewards within the same task and scoring version.
+
+## Games and setup
+
+A clean setup can build 45 tasks across eight games using pinned emulator dependencies and open-licensed community cartridges. Building the full set also requires the matching cartridge files for the 46 Stable Retro games.
 
 | Game | Tasks | Objective |
 | --- | ---: | --- |
@@ -48,13 +60,17 @@ python3.13 -m venv .venv
 source .venv/bin/activate
 python -m pip install harbor==0.28.0
 
-python -m workbench build-tasks --rom-dir roms --require-all
+python -m workbench build-tasks
 harbor run -p tasks/mario-1-1 -a oracle --job-name mario-oracle
 ```
 
+To recreate the development environment on Apple Silicon with Python 3.13.18, run [the setup script](setup-macos.sh) from a fresh checkout with `sh setup-macos.sh`. It installs the [pinned packages](requirements-macos-arm64.lock) into a new `.venv`. Docker and FFmpeg are separate system dependencies.
+
 A generated task carries its own Docker build contexts and instructions. Copy its directory to run it on another Harbor installation. Harbor accepts one task directory or a directory of tasks for parallel evaluation. [Harbor task format](https://docs.harborframework.com/tasks/overview)
 
-The full build checks the cartridge files before writing task packages. Put the matching `.nes` files in `roms/` or point `--rom-dir` to your local collection. Both the ROM cache and generated packages are ignored by Git. Run `python -m workbench build-tasks` to build 45 tasks from this checkout. Of these, 39 use pinned dependencies alone and six use the four local community cartridges.
+For all 93 tasks, run `python -m workbench build-tasks --rom-dir roms --require-all`. The full build checks the cartridge files before writing task packages. Put the matching `.nes` files in `roms/` or point `--rom-dir` to your local collection. Both the ROM cache and generated packages are ignored by Git. Run `python -m workbench build-tasks` to build 45 tasks from this checkout. Of these, 39 use pinned dependencies alone and six use the four local community cartridges.
+
+To verify the 46 local cartridges against the [SHA-256 manifest](docs/roms.sha256), run `shasum -a 256 -c docs/roms.sha256` from the repository root. Use `python -m workbench list-classics --rom-dir roms` to check compatible revisions with other filenames.
 
 Each trial allows up to 120 minutes for the agent experiment and 5 minutes for final verification.
 
